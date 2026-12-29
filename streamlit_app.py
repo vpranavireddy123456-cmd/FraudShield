@@ -13,7 +13,7 @@ st.set_page_config(
 )
 
 DB_PATH = os.path.join("database", "fraud.db")
-API_URL = "http://127.0.0.1:8000/predict"
+API_URL = "https://fraudshield-za24.onrender.com/predict"
 
 
 # DATABASE SETUP
