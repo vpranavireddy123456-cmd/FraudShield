@@ -4,12 +4,16 @@ import pandas as pd
 
 app = FastAPI(title="FraudShield API")
 
+import os
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
 model = joblib.load(
-    r"C:\Users\vprat\Downloads\archive\creditcard\models\random_forest.pkl"
+    os.path.join(BASE_DIR, "models", "random_forest.pkl")
 )
 
 scaler = joblib.load(
-    r"C:\Users\vprat\Downloads\archive\creditcard\models\scaler.pkl"
+    os.path.join(BASE_DIR, "models", "scaler.pkl")
 )
 
 @app.get("/")
